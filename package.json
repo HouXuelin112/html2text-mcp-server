@@ -1,6 +1,6 @@
 {
   "name": "html2text-mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "",
   "main": "index.js",
   "scripts": {
@@ -11,7 +11,10 @@
   },
   "mcp": {
     "type": "server",
-    "capabilities": ["tools", "resources"]
+    "capabilities": [
+      "tools",
+      "resources"
+    ]
   },
   "keywords": [],
   "author": "",
